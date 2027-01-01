@@ -1,13 +1,1655 @@
 [
     {
-        "he_authors": "מיכל טיקוצ'ינסקי",
-        "en_authors": "Michal Tikochinsky",
-        "he_title": "חיים היא; הלכה ונשים בצומתי חיים",
-        "en_title": "She Is Life; Halakha and Women at Life's Crossroads",
-        "heDesc": "*חיים היא: חיים והלכה בצומתי החיים* הוא ספר מאת הרבנית ד\"ר מיכל טיקוצ'ינסקי אשר מזמין את הקוראים למסע אל תוך שאלות הלכתיות עכשוויות הנוגעות למעמדן של נשים בדורנו. בעידן של שינויים מואצים בתפיסת התפקידים המגדריים ובמעמד האישה, נוצרת תנועה מתמדת בין השאיפה למענה הלכתי לשאלות ההווה לבין מחויבות למסורת הפסיקה. הספר מתמודד עם מטוטלת החיים הזאת, ומציע דיון על קו התפר שבין המציאות המשתנה לבין חיי ההלכה.",
-        "enDesc": "*She is Life: Women and Halakhah at Life’s Crossroads* is a contemporary work by Rabbanit Dr. Michal Tikochinsky addressing questions about women in Jewish law. The work delicately navigates the intersection between changing realities and loyalty to traditional halakhah. ",
-        "heShortDesc": "ספר בן זמננו מאת הרבנית ד\"ר מיכל טיקוצ'ינסקי על שאלות הלכתיות עכשוויות הנוגעות למעמדן של נשים ",
-        "enShortDesc": "Contemporary work by Rabbanit Dr. Michal Tikochinsky addressing questions about women in Jewish law\n",
+        "he_authors": "אלעזר מוורמייזא",
+        "en_authors": "Eleazar of Worms",
+        "series": "רוקח",
+        "he_title": "רוקח על שיר השירים",
+        "en_title": "Rokeach on Song of Songs",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "תנ\"ך",
+            "ראשונים על התנ״ך"
+        ],
+        "en_categories": [
+            "Tanakh",
+            "Rishonim on Tanakh"
+        ],
+        "he_era": "Rishonim",
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "חמדת ימים",
+        "he_title": "חמדת ימים על התורה",
+        "en_title": "Chemdat Yamim on Torah",
+        "heDesc": "'חמדת ימים' הוא פירוש על התורה ועל ההפטרות מאת רבי שלום שבזי, מגדולי החכמים והמשוררים של יהדות תימן. החיבור, שהושלם בסביבות שנת 1660, מקבץ פירושים מחיבורים רבים שקדמו לו, ובהם 'מדרש הגדול', הזוהר ופירוש רבי מנחם ריקנאטי, לצד חידושיו של המחבר עצמו. ברוח דרכי הפרד\"ס הוא נע בין הפשט, הרמז, הדרש והסוד. אף שהוא מוכר פחות משירתו, החיבור הוא הביטוי המרכזי למשנתו של שבזי.",
+        "enDesc": "Chemdat Yamim is a commentary on the Torah and haftarot by Rabbi Shalom Shabazi, the most celebrated rabbinic figure and poet of Yemenite Jewry. Completed around 1660, it collects interpretations from a wide range of earlier works, among them Midrash HaGadol, the Zohar and the commentary of Rabbi Menachem Recanati, alongside the author’s own insights. In keeping with the four levels of interpretation known as PaRDeS, it moves freely between plain meaning, allegory, homily and kabbalah. Though less famous than his poetry, the work is the central expression of Shabazi’s thought.",
+        "heShortDesc": "פירוש מן המאה ה-17 על התורה וההפטרות מאת רבי שלום שבזי, המשלב מדרש, אלגוריה וקבלה.",
+        "enShortDesc": "17th-century Yemenite commentary on the Torah and haftarot by Rabbi Shalom Shabazi, combining midrash, allegory and kabbalah.",
+        "he_categories": [
+            "תנ\"ך",
+            "אחרונים על התנ״ך"
+        ],
+        "en_categories": [
+            "Tanakh",
+            "Acharonim on Tanakh"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה ברכות",
+        "en_title": "Kehati on Mishnah Berakhot",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר זרעים"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Zeraim"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה פאה",
+        "en_title": "Kehati on Mishnah Peah",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר זרעים"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Zeraim"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה דמאי",
+        "en_title": "Kehati on Mishnah Demai",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר זרעים"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Zeraim"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה כלאים",
+        "en_title": "Kehati on Mishnah Kilayim",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר זרעים"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Zeraim"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה שביעית",
+        "en_title": "Kehati on Mishnah Sheviit",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר זרעים"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Zeraim"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה תרומות",
+        "en_title": "Kehati on Mishnah Terumot",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר זרעים"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Zeraim"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה מעשרות",
+        "en_title": "Kehati on Mishnah Maasrot",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר זרעים"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Zeraim"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה מעשר שני",
+        "en_title": "Kehati on Mishnah Maaser Sheni",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר זרעים"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Zeraim"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה חלה",
+        "en_title": "Kehati on Mishnah Challah",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר זרעים"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Zeraim"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה ערלה",
+        "en_title": "Kehati on Mishnah Orlah",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר זרעים"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Zeraim"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה ביכורים",
+        "en_title": "Kehati on Mishnah Bikkurim",
+        "heDesc": "",
+        "enDesc": "",
+        "heShortDesc": "",
+        "enShortDesc": "",
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר זרעים"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Zeraim"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה שבת",
+        "en_title": "Kehati on Mishnah Shabbat",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר מועד"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Moed"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה עירובין",
+        "en_title": "Kehati on Mishnah Eruvin",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר מועד"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Moed"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה פסחים",
+        "en_title": "Kehati on Mishnah Pesachim",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר מועד"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Moed"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה שקלים",
+        "en_title": "Kehati on Mishnah Shekalim",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר מועד"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Moed"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה יומא",
+        "en_title": "Kehati on Mishnah Yoma",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר מועד"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Moed"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה סוכה",
+        "en_title": "Kehati on Mishnah Sukkah",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר מועד"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Moed"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה ביצה",
+        "en_title": "Kehati on Mishnah Beitzah",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר מועד"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Moed"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה ראש השנה",
+        "en_title": "Kehati on Mishnah Rosh Hashanah",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר מועד"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Moed"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה תענית",
+        "en_title": "Kehati on Mishnah Ta'anit",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר מועד"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Moed"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה מגילה",
+        "en_title": "Kehati on Mishnah Megillah",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר מועד"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Moed"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה מועד קטן",
+        "en_title": "Kehati on Mishnah Moed Katan",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר מועד"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Moed"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה חגיגה",
+        "en_title": "Kehati on Mishnah Chagigah",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר מועד"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Moed"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה יבמות",
+        "en_title": "Kehati on Mishnah Yevamot",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר נשים"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Nashim"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה כתובות",
+        "en_title": "Kehati on Mishnah Ketubot",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר נשים"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Nashim"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה נדרים",
+        "en_title": "Kehati on Mishnah Nedarim",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר נשים"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Nashim"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה נזיר",
+        "en_title": "Kehati on Mishnah Nazir",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר נשים"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Nashim"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה סוטה",
+        "en_title": "Kehati on Mishnah Sotah",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר נשים"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Nashim"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה גיטין",
+        "en_title": "Kehati on Mishnah Gittin",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר נשים"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Nashim"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה קידושין",
+        "en_title": "Kehati on Mishnah Kiddushin",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר נשים"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Nashim"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה בבא קמא",
+        "en_title": "Kehati on Mishnah Bava Kamma",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר נזיקין"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Nezikin"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה בבא מציעא",
+        "en_title": "Kehati on Mishnah Bava Metzia",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר נזיקין"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Nezikin"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה בבא בתרא",
+        "en_title": "Kehati on Mishnah Bava Batra",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר נזיקין"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Nezikin"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה סנהדרין",
+        "en_title": "Kehati on Mishnah Sanhedrin",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר נזיקין"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Nezikin"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה מכות",
+        "en_title": "Kehati on Mishnah Makkot",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר נזיקין"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Nezikin"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה שבועות",
+        "en_title": "Kehati on Mishnah Shevuot",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר נזיקין"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Nezikin"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה עדיות",
+        "en_title": "Kehati on Mishnah Eduyot",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר נזיקין"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Nezikin"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה עבודה זרה",
+        "en_title": "Kehati on Mishnah Avodah Zarah",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר נזיקין"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Nezikin"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה אבות",
+        "en_title": "Kehati on Pirkei Avot",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר נזיקין"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Nezikin"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה הוריות",
+        "en_title": "Kehati on Mishnah Horayot",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר נזיקין"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Nezikin"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה זבחים",
+        "en_title": "Kehati on Mishnah Zevachim",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר קדשים"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Kodashim"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה מנחות",
+        "en_title": "Kehati on Mishnah Menachot",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר קדשים"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Kodashim"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה חולין",
+        "en_title": "Kehati on Mishnah Chullin",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר קדשים"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Kodashim"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה בכורות",
+        "en_title": "Kehati on Mishnah Bekhorot",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר קדשים"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Kodashim"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה ערכין",
+        "en_title": "Kehati on Mishnah Arakhin",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר קדשים"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Kodashim"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה תמורה",
+        "en_title": "Kehati on Mishnah Temurah",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר קדשים"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Kodashim"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה כריתות",
+        "en_title": "Kehati on Mishnah Keritot",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר קדשים"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Kodashim"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה מעילה",
+        "en_title": "Kehati on Mishnah Meilah",
+        "heDesc": "",
+        "enDesc": "",
+        "heShortDesc": "",
+        "enShortDesc": "",
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר קדשים"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Kodashim"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה תמיד",
+        "en_title": "Kehati on Mishnah Tamid",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר קדשים"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Kodashim"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה מדות",
+        "en_title": "Kehati on Mishnah Middot",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר קדשים"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Kodashim"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה קינים",
+        "en_title": "Kehati on Mishnah Kinnim",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר קדשים"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Kodashim"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה כלים",
+        "en_title": "Kehati on Mishnah Kelim",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר טהרות"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Tahorot"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה אהלות",
+        "en_title": "Kehati on Mishnah Oholot",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר טהרות"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Tahorot"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה נגעים",
+        "en_title": "Kehati on Mishnah Negaim",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר טהרות"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Tahorot"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה פרה",
+        "en_title": "Kehati on Mishnah Parah",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר טהרות"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Tahorot"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה טהרות",
+        "en_title": "Kehati on Mishnah Tahorot",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר טהרות"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Tahorot"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה מקואות",
+        "en_title": "Kehati on Mishnah Mikvaot",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר טהרות"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Tahorot"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה נדה",
+        "en_title": "Kehati on Mishnah Niddah",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר טהרות"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Tahorot"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה מכשירין",
+        "en_title": "Kehati on Mishnah Makhshirin",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר טהרות"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Tahorot"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה זבים",
+        "en_title": "Kehati on Mishnah Zavim",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר טהרות"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Tahorot"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה טבול יום",
+        "en_title": "Kehati on Mishnah Tevul Yom",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר טהרות"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Tahorot"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה ידים",
+        "en_title": "Kehati on Mishnah Yadayim",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר טהרות"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Tahorot"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "קהתי",
+        "he_title": "קהתי על משנה עוקצים",
+        "en_title": "Kehati on Mishnah Oktzin",
+        "heDesc": null,
+        "enDesc": null,
+        "heShortDesc": null,
+        "enShortDesc": null,
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "קהתי",
+            "סדר טהרות"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Kehati",
+            "Seder Tahorot"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "series": "משנת ארץ ישראל",
+        "he_title": "משנת ארץ ישראל על משנה כלים",
+        "en_title": "Mishnat Eretz Yisrael on Mishnah Kelim",
+        "heDesc": "",
+        "enDesc": "",
+        "heShortDesc": "",
+        "enShortDesc": "",
+        "he_categories": [
+            "משנה",
+            "פירושים מודרניים על המשנה",
+            "משנת ארץ ישראל",
+            "סדר טהרות"
+        ],
+        "en_categories": [
+            "Mishnah",
+            "Modern Commentary on Mishnah",
+            "Mishnat Eretz Yisrael",
+            "Seder Tahorot"
+        ],
+        "he_era": null,
+        "language": "he"
+    },
+    {
+        "he_authors": null,
+        "en_authors": null,
+        "he_title": "הרפואה כהלכה",
+        "en_title": "HaRefuah KaHalakhah",
+        "heDesc": "",
+        "enDesc": "",
+        "heShortDesc": "הלכות חולה, רופא ורפואה, מטרם יצירת האדם ועד אחרי מותו.",
+        "enShortDesc": "Encyclopedic halakhic guide to medicine, from before conception to after death.",
         "he_categories": [
             "הלכה",
             "ספרות מודרנית"
@@ -15,50 +1657,6 @@
         "en_categories": [
             "Halakhah",
             "Modern"
-        ],
-        "he_era": null,
-        "language": "he"
-    },
-    {
-        "he_authors": "יונתן זקס",
-        "en_authors": "Jonathan Sacks",
-        "he_title": "לחגוג את החיים; למצוא את האושר במקומות מפתיעים",
-        "en_title": "Celebrating Life; Finding Happiness in Unexpected Places",
-        "heDesc": "לחגוג את החיים: למצוא את האושר במקומות מפתיעים הוא ספר מאת הרב יונתן זקס שראה אור לראשונה בשנת 2000. בעקבות האובדן הכואב של אביו, יצא הרב זקס למסע אישי עמוק של גילוי מחודש של החיים עצמם. בתוך האבל הוא ביקש ללמוד לא רק כיצד לשרוד - אלא כיצד לחגוג את החיים באופן רענן, רווי השראה ומשמעות. מתוך מסעו הפרטי נולד הספר הזה, המבוסס בחלקו על טוריו הפופולריים של הרב זקס בעיתון ה\"טיימס\" הלונדוני.",
-        "enDesc": "Published in 2000 following the loss of Rabbi Jonathan Sacks’s father, *Celebrating Life: Finding Happiness in Unexpected Places* documents Sacks’s journey to celebrate life and discover happiness in new ways – through family, community, friendship, responsibilities, and a renewed relationship with God. Drawn in part from his columns in *The Times* newspaper, *Celebrating Life* is meant to be a work for people of all faiths and those of none.\n",
-        "heShortDesc": "חיבור מראשית המאה ה־21, העוסק בחיפושיו של הרב יונתן זקס אחר דרכים לחגוג את החיים בעקבות מות אביו",
-        "enShortDesc": "Early 21st-century work exploring R. Jonathan Sacks’s search for ways to celebrate life following his father’s death\n",
-        "he_categories": [
-            "מחשבת ישראל",
-            "ספרות מודרנית",
-            "הרב לורד יונתן זקס"
-        ],
-        "en_categories": [
-            "Jewish Thought",
-            "Modern",
-            "Rabbi Lord Jonathan Sacks"
-        ],
-        "he_era": null,
-        "language": "he"
-    },
-    {
-        "he_authors": "יונתן זקס",
-        "en_authors": "Jonathan Sacks",
-        "he_title": "עשרה נתיבים אל ה'; בתוך מרוץ החיים למצוא קרבת אלוהים",
-        "en_title": "Ten Paths to God",
-        "heDesc": "*עשרה נתיבים אל ה'* הוא חיבור קצר מאת הרב יונתן זקס, המבקש להציע הדרכה בהתמודדות עם שאלות יסוד שאדם עשוי לשאול את עצמו, כגון: \"מי אני?\", \"לשם מה אני כאן?\" ו\"כיצד עליי לחיות?\". החיבור מציג מבחר של מקורות שנבחרו כנקודות מוצא להתבוננות אישית ולהגות. כל מקור מציע נתיב לחיים מלאים ורוחניים יותר.",
-        "enDesc": "*Ten Paths to God* is a short work by Rabbi Jonathan Sacks that offers guidance on fundamental questions people may ask themselves, such as “Who am I?”, “Why am I here?”, and “How should I live?” The work presents a selection of texts carefully chosen as starting points for personal reflection and meditation. Each text offers a path toward a more fulfilled and spiritual life.",
-        "heShortDesc": "חיבור קצר בן זמננו מאת הרב יונתן זקס, המציג אוסף מקורות להתבוננות אישית ולהגות",
-        "enShortDesc": "\nShort work by R. Jonathan Sacks presenting a collection of texts for personal reflection and meditation\n",
-        "he_categories": [
-            "מחשבת ישראל",
-            "ספרות מודרנית",
-            "הרב לורד יונתן זקס"
-        ],
-        "en_categories": [
-            "Jewish Thought",
-            "Modern",
-            "Rabbi Lord Jonathan Sacks"
         ],
         "he_era": null,
         "language": "he"
